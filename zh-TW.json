@@ -1527,5 +1527,14 @@
   "Ceruleum tanks remaining to trigger delivery, less or equal": "Ceruleum tanks remaining to trigger delivery, less or equal",
   "FC points remaining to trigger delivery, less or equal": "FC points remaining to trigger delivery, less or equal",
   "Buy buff if needed": "Buy buff if needed",
-  "Exclude {0} from buff purchase": "Exclude {0} from buff purchase"
+  "Exclude {0} from buff purchase": "Exclude {0} from buff purchase",
+  "Make this plan forced": "Make this plan forced",
+  "Any forced plan will automatically run on ALL retainers after main plan (if exists). Manual plans can not be made forced.": "Any forced plan will automatically run on ALL retainers after main plan (if exists). Manual plans can not be made forced.",
+  "Blacklist individual items ({0} selected)###eitems": "Blacklist individual items ({0} selected)###eitems",
+  "These items will be excluded from entrusting, even if they are found among selected categories, items or duplicates.": "These items will be excluded from entrusting, even if they are found among selected categories, items or duplicates.",
+  "Transfer currently logged in character to this character info": "Transfer currently logged in character to this character info",
+  "Only deliver non-gear items": "Only deliver non-gear items",
+  "Items that actually have stats won't be deposited into armoire": "Items that actually have stats won't be deposited into armoire",
+  "ItemsBannedFromSelling": "ItemsBannedFromSelling",
+  "ItemsBannedFromDiscarding": "ItemsBannedFromDiscarding"
 }
